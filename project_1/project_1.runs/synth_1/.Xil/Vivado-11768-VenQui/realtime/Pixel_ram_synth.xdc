@@ -1,0 +1,1 @@
+set_property SRC_FILE_INFO {cfile:E:/Workspace/Project2/RTL/project_1/project_1.srcs/constrs_1/new/constraint_port.xdc rfile:../../../../../project_1.srcs/constrs_1/new/constraint_port.xdc id:1} [current_design]
