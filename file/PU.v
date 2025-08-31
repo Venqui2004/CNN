@@ -10,7 +10,7 @@ input wire [DATA_WIDTH-1:0] pixel,
 input wire [DATA_WIDTH-1:0] weight,
 output reg [DATA_WIDTH-1:0] out_PU
     );
-//internal vars
+
 reg [DATA_WIDTH-1:0] psum_reg;
 wire [2*DATA_WIDTH-1:0] prod;
 assign prod = pixel * weight;
