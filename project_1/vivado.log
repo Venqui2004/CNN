@@ -60,3 +60,5 @@ WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-f
 WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [E:\Workspace\Project2\RTL\file\Pixel_ram.v:]
 WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [E:\Workspace\Project2\RTL\file\PU.v:]
 WARNING: [filemgmt 56-199] Attempt to get parsing info during refresh. "On-the-fly" syntax checking information may be incorrect. [E:\Workspace\Project2\RTL\file\Bias_ram.v:]
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Aug 31 21:10:52 2025...

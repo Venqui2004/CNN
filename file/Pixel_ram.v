@@ -12,8 +12,7 @@ input wire [DATA_WIDTH-1:0] offset_row,
 input wire [DATA_WIDTH-1:0] data_in,
 output reg [0:D_BUFF*W_BUFF*DATA_WIDTH-1] data_out //[D_BUFF][W_BUFF]
     );
-    
-    
+	    
 reg [0:DATA_WIDTH*SIZE_MAX-1] RAM;
 integer i,j;
 
